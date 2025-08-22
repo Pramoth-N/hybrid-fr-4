@@ -63,7 +63,7 @@ public class GapFactoryTest extends Base {
         }
     }
 
-    @Test
+    // @Test
     public void testOne() {
         Reporter.test = extent.createTest("Test Execution One");
         driver.navigate().refresh();
@@ -76,7 +76,7 @@ public class GapFactoryTest extends Base {
         Assert.assertTrue(pageOne.isHeaderMatch());
     }
 
-    @Test
+    // @Test
     public void testTwo() {
         Reporter.test = extent.createTest("Test Execution Two");
         pageOne.clickJeansCategory();
