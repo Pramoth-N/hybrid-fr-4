@@ -11,4 +11,6 @@ public class PageOneUi {
     public static By close = By.cssSelector("#fui-modal- ~ button");
     public static By popUpDrawer = By.cssSelector("button.promoDrawer__wrapper");
     public static By tapToApplyBtn = By.className("pd__tap-to-apply");
+    public static By careers = By.cssSelector("#uxNavTranslatedOnly > li:nth-child(3)");
+    public static By gapInc = By.cssSelector("#uxNavTranslatedOnly > li:nth-child(3) > ul > li:nth-child(6) > a");
 }

@@ -88,6 +88,11 @@ public class GapFactoryTest extends Base {
     @Test
     public void testThree(){
         Reporter.test = extent.createTest("Test Execution Three");
-        
+        pageOne.clickPrivacyPolicy();
+        try {
+            Thread.sleep(300000);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
     }
 }

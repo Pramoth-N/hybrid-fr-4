@@ -62,4 +62,8 @@ public class PageOne {
         helper.clickOnElement(PageOneUi.tapToApplyBtn);
     }
 
+    public void clickPrivacyPolicy(){
+        helper.waitForElementToBeVisible(PageOneUi.privacyPolicy, 5);
+        helper.clickOnElement(PageOneUi.privacyPolicy);
+    }
 }
