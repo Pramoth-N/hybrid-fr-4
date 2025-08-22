@@ -99,7 +99,7 @@ public class GapFactoryTest extends Base {
         LoggerHandler.debug(driver.getCurrentUrl());
         System.out.println(driver.getCurrentUrl());
         Screenshot.captureScreenShot("gap-inc_screenshot");
-        
+        Reporter.attachScreenshotToReport("screenshot", Reporter.test, "Screenshot");
         // try {
         //     Thread.sleep(300000);
         // } catch (InterruptedException e) {
