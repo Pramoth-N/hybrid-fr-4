@@ -39,6 +39,8 @@ public class PageOne {
         }
     }
 
-    public void 
+    public void clickJeansCategory(){
+        helper.clickOnElement(PageOneUi);
+    }
 
 }
