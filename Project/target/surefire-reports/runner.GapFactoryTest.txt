@@ -1,8 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: runner.GapFactoryTest
 -------------------------------------------------------------------------------
-Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 108.195 s <<< FAILURE! - in runner.GapFactoryTest
-testThree(runner.GapFactoryTest)  Time elapsed: 38.577 s  <<< FAILURE!
-java.lang.AssertionError: expected [true] but found [false]
-	at runner.GapFactoryTest.testThree(GapFactoryTest.java:98)
-
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 77.129 s - in runner.GapFactoryTest
