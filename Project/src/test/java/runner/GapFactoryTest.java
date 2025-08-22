@@ -10,6 +10,7 @@ import com.aventstack.extentreports.ExtentReports;
 
 import pages.PageOne;
 import utils.Base;
+import utils.LoggerHandler;
 import utils.Reporter;
 import utils.WebDriverHelper;
 
@@ -44,6 +45,9 @@ public class GapFactoryTest extends Base{
 
     @Test
     public void testOne(){
-        
+        Reporter.test = extent.createTest("Test Execution")''
+        driver.navigate().refresh();
+        Reporter.test.info("refresh window");
+        LoggerHandler.info("refresh window");
     }
 }
