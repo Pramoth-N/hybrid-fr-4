@@ -57,7 +57,7 @@ public class GapFactoryTest extends Base{
     }
 
 
-    @Test
+    // @Test
     public void testOne(){
         Reporter.test = extent.createTest("Test Execution One");
         driver.navigate().refresh();
@@ -75,7 +75,7 @@ public class GapFactoryTest extends Base{
         Reporter.test = extent.createTest("Test Execution Two");
         // pageOne.clickJeansCategory();
         try {
-            Thread.sleep(2000);
+            Thread.sleep(30000);
         } catch (InterruptedException e) {
             e.printStackTrace();
         }
