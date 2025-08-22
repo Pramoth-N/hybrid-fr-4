@@ -10,4 +10,5 @@ public class PageOneUi {
     public static By privacyPolicy = By.cssSelector("#onetrust-policy-text > a");
     public static By close = By.cssSelector("#fui-modal- ~ button");
     public static By popUpDrawer = By.cssSelector("button.promoDrawer__wrapper");
+    public static By tapToApplyBtn = By.className("pd__tap-to-apply");
 }

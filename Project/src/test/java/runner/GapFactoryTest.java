@@ -80,5 +80,8 @@ public class GapFactoryTest extends Base {
         pageOne.clickJeansCategory();
         helper.waitTillPageReady();
         pageOne.closeModal();
+        pageOne.drawOffer();
+        Assert.assertTrue(driver.getCurrentUrl().contains("jeans"));
+        Screenshot.captureScreenShot("screenshot");
     }
 }

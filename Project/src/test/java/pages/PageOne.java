@@ -56,6 +56,10 @@ public class PageOne {
 
     public void drawOffer(){
         helper.clickOnElement(PageOneUi.popUpDrawer);
+        helper.waitForElementToBeVisible(PageOneUi.tapToApplyBtn, 5);
+        helper.clickOnElement(PageOneUi.tapToApplyBtn);
+        try{Thread.sleep(500);} catch(InterruptedException e){e.printStackTrace();}
+        helper.clickOnElement(PageOneUi.tapToApplyBtn);
     }
 
 }
