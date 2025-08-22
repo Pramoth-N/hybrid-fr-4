@@ -15,6 +15,7 @@ import pages.PageOne;
 import utils.Base;
 import utils.LoggerHandler;
 import utils.Reporter;
+import utils.Screenshot;
 import utils.WebDriverHelper;
 
 public class GapFactoryTest extends Base{
@@ -65,6 +66,7 @@ public class GapFactoryTest extends Base{
         helper.waitTillPageReady();
         pageOne.searchShorts();
         helper.waitTillPageReady();
+        Screenshot.captureScreenShot("shorts_screenshot");
         Assert.assertTrue(pageOne.isHeaderMatch());
     }
 }
