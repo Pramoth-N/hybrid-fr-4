@@ -1,8 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: runner.GapFactoryTest
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 7.846 s <<< FAILURE! - in runner.GapFactoryTest
-testOne(runner.GapFactoryTest)  Time elapsed: 2.309 s  <<< FAILURE!
-org.apache.poi.EmptyFileException: The supplied file was empty (zero bytes long)
-	at runner.GapFactoryTest.testOne(GapFactoryTest.java:66)
-
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.003 s - in runner.GapFactoryTest
