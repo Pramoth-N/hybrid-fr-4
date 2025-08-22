@@ -1,6 +1,11 @@
 package pages;
 
+import java.io.IOException;
+
 import uistore.PageOneUi;
+import utils.ExcelReader;
+import utils.LoggerHandler;
+import utils.Reporter;
 import utils.WebDriverHelper;
 
 public class PageOne {
@@ -12,8 +17,17 @@ public class PageOne {
     }
 
     public void searchShorts(){
-        String adat
-        helper.sendKeys(PageOneUi.searchBar, );
+        
+        String data;
+        try {
+            data = ExcelReader.readdata(path, "Sheet1", 0, 0);
+            helper.sendKeys(PageOneUi.searchBar, data);
+            helper.enterAction(PageOneUi.searchBar);
+        } catch (IOException e) {
+            e.printStackTrace();
+            Reporter.test.fail("No data found on Sheet");
+            LoggerHandler.logger.error("No data found on Sheet", e);
+        }
     }
 
 }

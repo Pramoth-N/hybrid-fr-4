@@ -9,7 +9,7 @@ import org.apache.log4j.PatternLayout;
 
 public class LoggerHandler {
 
-    private static final Logger logger = Logger.getLogger(LoggerHandler.class);
+    public static final Logger logger = Logger.getLogger(LoggerHandler.class);
 
 
 
