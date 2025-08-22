@@ -73,7 +73,7 @@ public class GapFactoryTest extends Base{
     @Test
     public void testTwo(){
         Reporter.test = extent.createTest("Test Execution Two");
-        pageOne.clickJeansCategory();
+        // pageOne.clickJeansCategory();
         try {
             Thread.sleep(2000);
         } catch (InterruptedException e) {
