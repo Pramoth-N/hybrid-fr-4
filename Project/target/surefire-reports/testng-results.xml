@@ -1,21 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-22T14:34:30 UTC" name="Surefire suite" finished-at="2025-08-22T14:35:23 UTC" duration-ms="53152">
+  <suite started-at="2025-08-22T14:40:42 UTC" name="Surefire suite" finished-at="2025-08-22T14:42:13 UTC" duration-ms="91321">
     <groups>
     </groups>
-    <test started-at="2025-08-22T14:34:30 UTC" name="Surefire test" finished-at="2025-08-22T14:35:23 UTC" duration-ms="53152">
+    <test started-at="2025-08-22T14:40:42 UTC" name="Surefire test" finished-at="2025-08-22T14:42:13 UTC" duration-ms="91321">
       <class name="runner.GapFactoryTest">
-        <test-method is-config="true" signature="beforeClass()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:34:30 UTC" name="beforeClass" finished-at="2025-08-22T14:34:30 UTC" duration-ms="250" status="PASS">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:40:42 UTC" name="beforeClass" finished-at="2025-08-22T14:40:42 UTC" duration-ms="273" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClass -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:34:30 UTC" name="setUp" finished-at="2025-08-22T14:34:39 UTC" duration-ms="9305" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:40:42 UTC" name="setUp" finished-at="2025-08-22T14:40:51 UTC" duration-ms="8916" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="testThree()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:34:39 UTC" name="testThree" finished-at="2025-08-22T14:35:22 UTC" duration-ms="42859" status="FAIL">
+        <test-method signature="testOne()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:40:51 UTC" name="testOne" finished-at="2025-08-22T14:41:01 UTC" duration-ms="9841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOne -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:41:01 UTC" name="tearDown" finished-at="2025-08-22T14:41:01 UTC" duration-ms="255" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOne status=SUCCESS method=GapFactoryTest.testOne()[pri:0, instance:runner.GapFactoryTest@769f71a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:41:01 UTC" name="setUp" finished-at="2025-08-22T14:41:11 UTC" duration-ms="9949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testThree()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:41:11 UTC" name="testThree" finished-at="2025-08-22T14:41:43 UTC" duration-ms="31711" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[expected [true] but found [false]]]>
@@ -66,7 +85,7 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testThree -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:35:22 UTC" name="tearDown" finished-at="2025-08-22T14:35:23 UTC" duration-ms="437" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:41:43 UTC" name="tearDown" finished-at="2025-08-22T14:41:43 UTC" duration-ms="512" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -77,7 +96,26 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="flushOut()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:35:23 UTC" name="flushOut" finished-at="2025-08-22T14:35:23 UTC" duration-ms="232" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:41:43 UTC" name="setUp" finished-at="2025-08-22T14:42:02 UTC" duration-ms="18906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testTwo()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:42:02 UTC" name="testTwo" finished-at="2025-08-22T14:42:13 UTC" duration-ms="10560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTwo -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:42:13 UTC" name="tearDown" finished-at="2025-08-22T14:42:13 UTC" duration-ms="187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testTwo status=SUCCESS method=GapFactoryTest.testTwo()[pri:0, instance:runner.GapFactoryTest@769f71a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushOut()[pri:0, instance:runner.GapFactoryTest@769f71a9]" started-at="2025-08-22T14:42:13 UTC" name="flushOut" finished-at="2025-08-22T14:42:13 UTC" duration-ms="182" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- flushOut -->

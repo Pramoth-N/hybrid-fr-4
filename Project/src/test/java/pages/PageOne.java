@@ -62,7 +62,7 @@ public class PageOne {
         try{Thread.sleep(500);} catch(InterruptedException e){e.printStackTrace();}
         helper.clickOnElement(PageOneUi.tapToApplyBtn);
     }
-
+    
     public void clickPrivacyPolicy(){
         helper.waitForElementToBeVisible(PageOneUi.privacyPolicy, 5);
         helper.clickOnElement(PageOneUi.privacyPolicy);
@@ -71,6 +71,7 @@ public class PageOne {
     public void clickGapInc(){
         helper.waitTillPageReady();
         helper.hoverOverElement(PageOneUi.careers);
+        try{Thread.sleep(1000);} catch(InterruptedException e){e.printStackTrace();}
         helper.waitForElementToBeVisible(PageOneUi.gapInc, 5);
         helper.clickOnElement(PageOneUi.gapInc);
         helper.waitTillPageReady();
