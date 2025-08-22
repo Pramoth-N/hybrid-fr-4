@@ -84,4 +84,10 @@ public class GapFactoryTest extends Base {
         Assert.assertTrue(driver.getCurrentUrl().contains("jeans"));
         Screenshot.captureScreenShot("screenshot");
     }
+    
+    @Test
+    public void testThree(){
+        Reporter.test = extent.createTest("Test Execution Three");
+        
+    }
 }
