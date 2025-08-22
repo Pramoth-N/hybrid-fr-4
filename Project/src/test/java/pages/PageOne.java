@@ -54,4 +54,8 @@ public class PageOne {
         helper.clickOnElement(PageOneUi.jeans );
     }
 
+    public void drawOffer(){
+        helper.clickOnElement(PageOneUi.popUpDrawer);
+    }
+
 }
