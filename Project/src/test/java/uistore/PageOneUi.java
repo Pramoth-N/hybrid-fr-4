@@ -6,5 +6,5 @@ public class PageOneUi {
     public static By searchBar = By.name("searchText");
     public static By resultHeader = By.cssSelector("#search h1");
     public static By girls = By.cssSelector("ul.topnav > li:nth-child(4)");
-    public static By jeans = By.
+    public static By jeans = By.cssSelector("a[aria-label='categories jeans']");
 }

@@ -40,7 +40,9 @@ public class PageOne {
     }
 
     public void clickJeansCategory(){
-        helper.clickOnElement(PageOneUi);
+        helper.hoverOverElement(PageOneUi.girls);
+        helper.waitForElementToBeVisible(PageOneUi.jeans, 5);
+        helper.clickOnElement(PageOneUi.jeans);
     }
 
 }
