@@ -96,6 +96,8 @@ public class GapFactoryTest extends Base {
         helper.switchToNewWindow(parentHandles);
         pageOne.clickGapInc();
         Assert.assertTrue(driver.getCurrentUrl().contains("gap-inc"));
+        LoggerHandler.debug(driver.getCurrentUrl());
+        System.out.println(driver.getCurrentUrl());
         Screenshot.captureScreenShot("gap-inc_screenshot");
         
         // try {
