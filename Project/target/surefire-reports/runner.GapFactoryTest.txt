@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: runner.GapFactoryTest
 -------------------------------------------------------------------------------
-Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 77.844 s - in runner.GapFactoryTest
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 72.686 s - in runner.GapFactoryTest
