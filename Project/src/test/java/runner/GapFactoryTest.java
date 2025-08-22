@@ -62,6 +62,7 @@ public class GapFactoryTest extends Base{
         driver.navigate().refresh();
         Reporter.test.info("refresh window");
         LoggerHandler.info("refresh window");
+        helper.waitTillPageReady();
         pageOne.searchShorts();
         helper.waitTillPageReady();
         Assert.assertTrue(pageOne.isHeaderMatch());
