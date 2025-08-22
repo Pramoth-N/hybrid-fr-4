@@ -8,4 +8,5 @@ public class PageOneUi {
     public static By girls = By.cssSelector("ul.topnav > li:nth-child(4)");
     public static By jeans = By.cssSelector("a[aria-label='categories jeans']");
     public static By privacyPolicy = By.cssSelector("#onetrust-policy-text > a");
+    public static By close = By.cssSelector("#fui-modal- ~ button");
 }

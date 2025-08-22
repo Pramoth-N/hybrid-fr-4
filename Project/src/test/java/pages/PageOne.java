@@ -16,6 +16,15 @@ public class PageOne {
         this.helper = helper;
     }
 
+    public void closeModal(){
+        try {
+            helper.waitForElementToBeVisible(PageOneUi.close, 10);
+            helper.clickOnElement(PageOneUi.close);
+        } catch (Exception e) {
+            System.err.println(e.getMessage());
+            LoggerHandler.logger.error("Button not found" , e);
+        }
+    }
     public void searchShorts(){
         
         String data;

@@ -39,6 +39,7 @@ public class GapFactoryTest extends Base {
         openBrowser();
         helper = new WebDriverHelper(driver);
         pageOne = new PageOne(helper);
+        pageOne.closeModal();
     }
 
     @AfterMethod
@@ -60,7 +61,7 @@ public class GapFactoryTest extends Base {
         }
     }
 
-    // @Test
+    @Test
     public void testOne() {
         Reporter.test = extent.createTest("Test Execution One");
         driver.navigate().refresh();
@@ -76,9 +77,9 @@ public class GapFactoryTest extends Base {
     @Test
     public void testTwo() {
         Reporter.test = extent.createTest("Test Execution Two");
-        // pageOne.clickJeansCategory();
+        pageOne.clickJeansCategory();
         try {
-            Thread.sleep(300000);
+            Thread.sleep(3000);
         } catch (InterruptedException e) {
             e.printStackTrace();
         }
