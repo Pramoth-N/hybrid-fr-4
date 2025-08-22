@@ -1,6 +1,7 @@
 package pages;
 
 import java.io.IOException;
+import java.util.Set;
 
 import uistore.PageOneUi;
 import utils.ExcelReader;
@@ -18,7 +19,7 @@ public class PageOne {
 
     public void closeModal(){
         try {
-            helper.waitForElementToBeVisible(PageOneUi.close, 10);
+            helper.waitForElementToBeVisible(PageOneUi.close, 3);
             helper.clickOnElement(PageOneUi.close);
         } catch (Exception e) {
             System.err.println(e.getMessage());
@@ -65,5 +66,12 @@ public class PageOne {
     public void clickPrivacyPolicy(){
         helper.waitForElementToBeVisible(PageOneUi.privacyPolicy, 5);
         helper.clickOnElement(PageOneUi.privacyPolicy);
+    }
+    public void clickGapInc(){
+        helper.waitTillPageReady();
+        helper.hoverOverElement(PageOneUi.careers);
+        helper.waitForElementToBeVisible(PageOneUi.gapInc, 5);
+        helper.clickOnElement(PageOneUi.gapInc);
+        helper.waitTillPageReady();
     }
 }

@@ -1,5 +1,7 @@
 package runner;
 
+import java.util.Set;
+
 import org.openqa.selenium.NoSuchSessionException;
 import org.testng.Assert;
 import org.testng.ITestResult;
@@ -88,11 +90,18 @@ public class GapFactoryTest extends Base {
     @Test
     public void testThree(){
         Reporter.test = extent.createTest("Test Execution Three");
+        Set<String> parentHandles = driver.getWindowHandles();
         pageOne.clickPrivacyPolicy();
-        try {
-            Thread.sleep(300000);
-        } catch (InterruptedException e) {
-            e.printStackTrace();
-        }
+        helper.waitForNewWindow(5, parentHandles.size());
+        helper.switchToNewWindow(parentHandles);
+        pageOne.clickGapInc();
+        Assert.assertTrue(driver.getCurrentUrl().contains("gap-inc"));
+        Screenshot.captureScreenShot("gap-inc_screenshot");
+        
+        // try {
+        //     Thread.sleep(300000);
+        // } catch (InterruptedException e) {
+        //     e.printStackTrace();
+        // }
     }
 }

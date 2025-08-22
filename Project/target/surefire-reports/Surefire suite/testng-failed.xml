@@ -6,8 +6,8 @@
       <class name="runner.GapFactoryTest">
         <methods>
           <include name="flushOut"/>
-          <include name="testOne"/>
           <include name="setUp"/>
+          <include name="testThree"/>
           <include name="beforeClass"/>
           <include name="tearDown"/>
         </methods>
