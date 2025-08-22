@@ -61,6 +61,7 @@ public class PageOne {
         helper.clickOnElement(PageOneUi.tapToApplyBtn);
         try{Thread.sleep(500);} catch(InterruptedException e){e.printStackTrace();}
         helper.clickOnElement(PageOneUi.tapToApplyBtn);
+        LoggerHandler.info("clicked on tap to apply");
     }
     
     public void clickPrivacyPolicy(){
