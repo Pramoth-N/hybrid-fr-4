@@ -30,4 +30,13 @@ public class PageOne {
         }
     }
 
+    public boolean isHeaderMatch(){
+        try {
+            return helper.getText(PageOneUi.resultHeader).contains( ExcelReader.readdata(path, "Sheet1", 0, 0));
+        } catch (IOException e) {
+            e.printStackTrace();
+            return false;
+        }
+    }
+
 }

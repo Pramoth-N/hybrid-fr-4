@@ -1,5 +1,7 @@
 package runner;
 
+import org.testng.Assert;
+import org.testng.ITestResult;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
@@ -7,6 +9,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.Status;
 
 import pages.PageOne;
 import utils.Base;
@@ -38,16 +41,29 @@ public class GapFactoryTest extends Base{
 
 
     @AfterMethod
-    public void tearDown(){
-        driver.quit();
+    public void tearDown(ITestResult result){
+       if (result.getStatus() == ITestResult.FAILURE) {
+            Reporter.test.log(Status.FAIL, "Test Failed: " + result.getThrowable());
+            Reporter.attachScreenshotToReport("fail-ss", Reporter.test ,"Test failed");
+        } else if (result.getStatus() == ITestResult.SUCCESS) {
+            Reporter.test.log(Status.PASS, "Test Passed");
+        } else if (result.getStatus() == ITestResult.SKIP) {
+            Reporter.test.log(Status.SKIP, "Test Skipped: " + result.getThrowable());
+        }
+        if(driver != null){
+            driver.quit();
+        }
     }
 
 
     @Test
     public void testOne(){
-        Reporter.test = extent.createTest("Test Execution")''
+        Reporter.test = extent.createTest("Test Execution");
         driver.navigate().refresh();
         Reporter.test.info("refresh window");
         LoggerHandler.info("refresh window");
+        pageOne.searchShorts();
+        helper.waitTillPageReady();
+        Assert.assertTrue(pageOne.isHeaderMatch());
     }
 }

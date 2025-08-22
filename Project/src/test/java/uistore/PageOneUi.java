@@ -4,4 +4,5 @@ import org.openqa.selenium.By;
 
 public class PageOneUi {
     public static By searchBar = By.name("searchText");
+    public static By resultHeader = By.cssSelector("#search h1");
 }
